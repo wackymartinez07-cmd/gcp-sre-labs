@@ -1,0 +1,5 @@
+[
+  {"severity": "INFO", "textPayload": "request accepted"},
+  {"severity": "ERROR", "textPayload": "dependency failed"},
+  {"severity": "CRITICAL", "textPayload": "service unavailable"}
+]

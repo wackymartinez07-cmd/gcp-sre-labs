@@ -1,0 +1,5 @@
+[
+  {"data": "checkout outage", "attributes": {"severity": "page"}},
+  {"data": "capacity review", "attributes": {"severity": "ticket"}},
+  {"data": "unclassified event", "attributes": {}}
+]

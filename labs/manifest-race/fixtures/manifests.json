@@ -1,0 +1,5 @@
+{
+  "baseline": {"release": "stable", "revision": 1},
+  "candidates": [{"release": "alpha", "revision": 2}, {"release": "beta", "revision": 2}],
+  "replacement": {"release": "reconciled", "revision": 3}
+}

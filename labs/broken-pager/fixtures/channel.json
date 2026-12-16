@@ -1,0 +1,1 @@
+{"type":"email","recipient":"sre@example.invalid","threshold_metric":"custom.googleapis.com/sre/error_count"}
